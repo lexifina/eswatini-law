@@ -1,0 +1,2 @@
+# Long title
+An Act to provide for fees and charges to which notaries public and sworn translators shall be entitled, and to prescribe a tariff of the fees and charges of conveyancers and notaries in connection with the preparation, passing and registration of deeds, bonds or other documents whatever registrable in the Deeds Office for Swaziland, and to provide for the taxation of any such fees or charges.
