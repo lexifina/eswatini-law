@@ -1,0 +1,3 @@
+# 27oct. Removal from and restoration to the roll and publication of orders
+(1) A legal practitioner whose name has been removed from the roll may make application in the same manner as provided in this Act to have his name restored to the roll.
+(2) The Registrar shall, as soon as practicable, publish in the Gazette any order removing or suspending the name of a legal practitioner from or restoring it to the roll and if the legal practitioner is also registered or enrolled as such in a country other than Swaziland, the Registrar shall, in addition, submit such information to any other authorities with which such practitioner is registered or enrolled in that country.
