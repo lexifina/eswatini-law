@@ -1,0 +1,2 @@
+# 12bis. Return of escaped prisoners
+If a person who has been convicted of a relevant offence in a designated country is unlawfully at large before the expiry of his sentence for that offence or in breach of a condition of a licence to be at large is found in Swaziland, the provisions of this Act relating to the arrest and return of a person accused of a relevant offence shall apply with such modifications and adaptations as are necessary for the purpose of returning such person to the country in which he was convicted.
