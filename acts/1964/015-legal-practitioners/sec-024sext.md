@@ -1,0 +1,2 @@
+# 24sext. Offences and penalties for contravention of section 24bis, ter, quat and quin
+Any legal practitioner who fails to comply with section 24bis, ter, quat or quin shall be guilty of an offence and liable on conviction to a fine of five hundred emalangeni or imprisonment for eighteen months or both and shall be guilty of unprofessional conduct and liable to be struck off the roll or suspended from practice.
