@@ -1,0 +1,2 @@
+# 27sext. Other powers, immunities and privileges of Tribunal
+In the performance of the functions of the Tribunal a member of the Tribunal and every person carrying out any such functions under the direction of the Tribunal shall have the same powers, privileges and immunities as a Judge of the High Court or, as the case may be, an Officer of the High Court and all proceedings before the Tribunal shall be privileged in the same manner and to the same extent as proceedings before the High Court.
