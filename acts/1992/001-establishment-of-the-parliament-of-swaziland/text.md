@@ -1,0 +1,2 @@
+# text
+Provided that two or more government departments may be placed under the supervision of one principal secretary, and any department of government in which the Minister charged with responsibility is assisted by a Deputy Minister, may be placed under the supervision of two principal secretaries or such greater number of principal secretaries as does not exceed the number of Ministers in such department.
