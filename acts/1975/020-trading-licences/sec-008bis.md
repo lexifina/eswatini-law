@@ -1,0 +1,6 @@
+# 8bis. Power of revocation or suspension
+(1) A licensing officer may at any time on good cause after due notice in writing to the licensee concerned revoke or suspend for such period as the licensing officer may deem fit, any licence granted, amended or transferred under section 7 or issued under the Act hereby repealed:
+Provided that a licence, entitling the holder thereof to carry on any business on Swazi nation land, shall not be revoked or suspended unless the Ngwenyama or a person authorised by him in writing in that behalf has given his written consent to such revocation or suspension.
+(2) The notice referred to subsection (1) shall call upon the licensee concerned to show cause by making any oral or written representation to the licensing officer within a reasonable period to be stated in such notice why the licence referred to shall not be revoked or suspended, as the case may be.
+(3) Any person who carries on the business in respect of which the licence has been revoked after such revocation or, if the licence has been suspended during the period of such suspension, shall be guilty of an offence and liable on conviction to imprisonment for two years or a fine of 500 emalangeni.
+(4) Sections 9 and 10 shall mutatis mutandis apply to a revocation or suspension of a licence in terms of this section.
