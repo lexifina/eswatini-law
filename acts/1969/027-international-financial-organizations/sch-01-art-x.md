@@ -1,0 +1,2 @@
+# Article X — Relations with other international organisations
+The Fund shall co-operate within the terms of this Agreement with any general international organisation and with public international organisations having specialised responsibilities in related fields. Any arrangements for such co-operation which would involve a modification of any provision of this Agreement may be effected only after amendment to this Agreement under Article XXVIII.
