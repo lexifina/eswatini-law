@@ -1,0 +1,2 @@
+# 24ter. Books of account to be examined by chartered accountant
+Every practising legal practitioner other than an advocate, shall cause his books of account to be examined at his own expense at least once a year by an Auditor registered under the Accountants Act, 1985 and for the purposes of this Act, any reference to a public accountant shall be construed as a reference to a chartered accountant registered under that Act.
