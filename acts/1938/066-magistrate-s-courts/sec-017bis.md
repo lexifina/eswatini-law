@@ -1,0 +1,2 @@
+# 17bis. Attachment to found or confirm jurisdiction
+A court of the first class may order attachment of person or property to found or confirm jurisdiction against any person who does not reside in Swaziland, in respect of an action within its jurisdiction where the claim or the value of the matter in dispute amounts to at least E40, exclusive of any costs in respect of the recovery thereof, and may grant an order allowing service of any process in such action to be effected in such manner as may be stated in such order.
