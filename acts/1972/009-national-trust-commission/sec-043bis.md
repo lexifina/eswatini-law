@@ -1,0 +1,2 @@
+# 43bis. Non-application of certain laws to parks, reserves, monuments and relics
+The provisions of the Wild Birds Protection Act, No. 45 of 1914, the Protection of Freshwater Fish Act, No. 75 of 1937, and Game Control Act, No. 37 of 1947, the Flora Protection Act, No. 45 of 1952, the Game Act, No. 51 of 1953 and the Grass Fires Act, No. 44 of 1955 shall not apply within the boundaries of any park, reserve, monument or relic proclaimed under this Act.
