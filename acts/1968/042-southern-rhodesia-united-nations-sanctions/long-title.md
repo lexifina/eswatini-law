@@ -1,0 +1,2 @@
+# Long title
+An Act to take certain measures in relation to Southern Rhodesia, including measures relating to trade and dealings in, and the carriage of, goods, the operation, of airlines and aircraft, entry into their territories of persons connected with Southern Rhodesia and the promotion of emigration to Southern Rhodesia; in furtherance of a resolution of the United Nations passed on the 29th May, 1968.
