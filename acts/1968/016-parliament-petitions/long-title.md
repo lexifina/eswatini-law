@@ -1,0 +1,2 @@
+# Long title
+An Act to make provision with respect to Applications to the High Court for the Determination of Questions whether a Person is validly elected as, or, as the case may be, validly appointed as, Member of the Senate or of the House of Assembly or elected as Speaker or Deputy Speaker of the House of Assembly or President of the Senate or whether a seat in the Senate or House of Assembly has become vacant.
