@@ -1,0 +1,2 @@
+# 6bis. Exemption from income tax
+Notwithstanding any other law, the Corporation shall not pay any normal tax under section 6 of the Income Tax (Consolidation) Act, 1959, in respect of any profits of the Corporation not distributed by it to its shareholders until such time as the amount in the general reserve fund is for the first time equal to twice the amount of the authorised share capital of the Corporation in terms of section 5 hereof.
