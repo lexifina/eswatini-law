@@ -1,0 +1,5 @@
+# Article 13
+The authors of musical works shall have the exclusive right of authorising (1) the adaptation of those works to instruments which can reproduce them mechanically; (2) the public performance of the said works by means of these instruments.
+Reservations and conditions relating to the application of this Article may be determined by the domestic legislation of each country in so far as it is concerned; but the effect of any such reservations and conditions will be strictly limited to the country which has put them in force.
+The provisions of paragraph 1 shall not be retroactive, and consequently shall not be applicable in any country of the Union to works which have been lawfully adapted in that country to mechanical instruments before the coming into force of the present Convention.
+Adaptations made by virtue of paragraphs 2 and 3 of the present Article, and imported without the authority of the interested parties into a country where they would not be lawful, shall be liable to seizure in that country.

@@ -1,0 +1,2 @@
+# Article IV
+The expression "literary or artistic works" comprehends books, pamphlets, and all other writings; dramatic or dramatico-musical works, musical compositions, with or without words; works of design, painting, sculpture, and engraving, lithographs, illustrations, geographical charts, plans, sketches, and plastic works relating to geography, topography, architecture or science, in general; in fact every production whatsoever in the literary, scientific, or artistic domain which can be published by any mode of impression or reproduction.

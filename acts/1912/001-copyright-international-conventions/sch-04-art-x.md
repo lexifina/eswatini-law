@@ -1,0 +1,3 @@
+# Article X
+The present Convention shall remain in force for ten years from the day on which the ratifications are exchanged; and in case neither of the two high contracting parties shall have given notice twelve months before the expiration of the said period of ten years of their intention of terminating the present Convention, it shall remain in force until the expiration of one year from the day on which either of the high contracting parties shall have given such notice.
+Her Britannic Majesty's Government shall also have the right to denounce the Convention in the same manner, on behalf of any of the colonies or foreign possessions mentioned in Article IX separately.

@@ -1,0 +1,3 @@
+# Article X
+The following shall be specially included amongst the illicit reproductions to which the present Convention applies: unauthorised indirect appropriations of a literary or artistic work, of various kinds, such as adaptations, musical arrangements, etc. when they are only the reproduction of a particular work, in the same form, or in another form, without essential alterations, additions, or abridgments, so as not to present the character of a new original work.
+It is agreed that, in the application of the present Article, the tribunals of the various countries of the Union will, if there is occasion, conform themselves to the provisions of their respective laws.

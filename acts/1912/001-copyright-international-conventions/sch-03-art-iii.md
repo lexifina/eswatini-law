@@ -1,0 +1,2 @@
+# Article III
+The countries of the Union which are not parties to the present Additional Act shall at any time be allowed to accede thereto on their request to that effect. This stipulation shall apply equally to countries which may hereafter accede to the Convention of the 9th September, 1886. It will suffice for this purpose that such accession should be notified in writing to the Swiss Federal Council, who shall in turn communicate it to the other Governments.

@@ -1,0 +1,2 @@
+# Article XV
+It is understood that the Governments of the countries of the Union reserve to themselves respectively the right to enter into separate and particular arrangements between each other provided always that such arrangements confer upon authors or their lawful representatives more extended rights than those granted by the Union, or embody other stipulations not contrary to the present Convention.

@@ -1,0 +1,2 @@
+# Article 12
+The following shall be specially included among the unlawful reproductions to which the present Convention applies: unauthorised indirect appropriations of a literary or artistic work, such as adaptations, musical arrangements, transformations of a novel, tale, or piece of poetry into a dramatic piece and vice versa, etc. when they are only the reproduction of that work, in the same form or in another form without essential alterations, additions, or abridgments, and do not present the character of a new original work.

@@ -1,0 +1,4 @@
+# Article 7
+The term of protection granted by the present Convention shall include the life of the author and fifty years after his death.
+Nevertheless, in case such term of protection should not be uniformly adopted by all the countries of the Union, the term shall be regulated by the law of the country where protection is claimed, and must not exceed the term fixed in the country of origin of the work. Consequently the contracting countries shall only be bound to apply the provisions of the preceding paragraph in so far as such provisions are consistent with their domestic laws.
+For photographic works and works produced by a process analogous to photography, for posthumous works, for anonymous or pseudonymous works, the term of protection shall be regulated by the law of the country where protection is claimed, provided that the said term shall not exceed the term fixed in the country of origin of the work.

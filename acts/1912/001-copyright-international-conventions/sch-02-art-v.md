@@ -1,0 +1,5 @@
+# Article V
+Authors who are subjects or citizens of any of the countries of the Union, or their lawful representatives, shall enjoy in the other countries the exclusive right of making or authorising the translation of their works until the expiration of ten years from the publication of the original work in one of the countries of the Union.
+For works published in incomplete parts ("livraisons") the period of ten years shall commence from the date of publication of the last part of the original work.
+For works composed of several volumes published at intervals, as well as for bulletins or collections ("cahiers") published by literary or scientific societies, or by private persons, each volume, bulletin, or collection shall be with regard to the period of ten years, considered as a separate work.
+In the cases provided for by the present Article, and for the calculation of the terms of protection, the 31st December of the year in which the work was published shall be regarded as the date of publication.

@@ -1,0 +1,3 @@
+# Article 15
+In order that the authors of works protected by the present Convention shall, in the absence of proof to the contrary, be considered as such, and be consequently admitted to institute proceedings against pirates before the Courts of the various countries of the Union, it will be sufficient that their name be indicated on the work in the accustomed manner.
+For anonymous or pseudonymous works the publisher, whose name is indicated on the work, shall be entitled to protect the rights belonging to the author. He shall be, without other proof, deemed to be the legal representative of the anonymous or pseudonymous author.

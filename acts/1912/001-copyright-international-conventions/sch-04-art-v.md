@@ -1,0 +1,4 @@
+# Article V
+In the British Empire, and in the Kingdoms and States represented in the Austrian Reichsrath, the enjoyment of the rights secured by the present Convention is subject only to the accomplishment of the conditions and formalities prescribed by the law of that State in which the work is first published; and no further formalities or conditions shall be required in the other country.
+Consequently it shall not be necessary that a work which has obtained legal protection in one country should be registered, or copies thereof deposited in the other country, in order that the remedies against infringement may be obtained which are granted in the other country to works first published there.
+In the dominions of the Hungarian Crown the enjoyment of these rights is subject, however, to the accomplishment of the conditions and formalities prescribed by the laws and regulations both of Great Britain and of Hungary.

@@ -1,0 +1,2 @@
+# Article 20
+The Governments of the countries of the Union reserve to themselves the right to enter into special arrangements between each other, provided always that such arrangements confer upon authors more extended rights than those granted by the Union, or embody other stipulations not contrary to the present Convention. The provisions of existing arrangements which answer to the above-mentioned conditions shall remain applicable.

@@ -1,0 +1,4 @@
+# Article XI
+In order that the authors of works protected by the present Convention shall, in the absence of proof to the contrary, be considered as such, and be consequently admitted to institute proceedings against pirates before the Courts of the various countries of the Union, it will be sufficient that their name be indicated on the work in the accustomed manner.
+For anonymous or pseudonymous works, the publisher whose name is indicated on the work shall be entitled to protect the rights belonging to the author. He shall be, without other proof, deemed to be the lawful representative of the anonymous or pseudonymous author.
+It is, nevertheless, agreed that the tribunals may, if necessary, require the production of a certificate from the competent authority to the effect that the formalities prescribed by law in the country of origin have been accomplished, as contemplated in Article II.

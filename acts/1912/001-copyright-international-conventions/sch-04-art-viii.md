@@ -1,0 +1,9 @@
+# Article VIII
+The provisions of the present Convention shall be applied to literature or artistic works produced prior to the date of its coming into effect, subject, however, to the limitations prescribed by the following regulations:
+(a) In the Austro-Hungarian Monarchy —
+Copies completed before the coming into force of the present Convention, the production of which has been hitherto allowed, can also be circulated in future.
+In the same manner, appliances for the reproduction of works, such as stereotypes, wood-blocks, and engraved plates of every description, such as lithographers' stones, if their production has not hitherto been prohibited, may continue to be used during a period of four years from the coming into force of the present Convention.
+The distribution of such copies, and the use of the said appliances is, however, only permitted if an inventory of the said copies and appliances is taken by the government in question, in consequence of an application of the interested party, within three months from the coming into force of the present Convention, and if these copies and appliances are marked with a special stamp.
+Dramatic and dramatico-musical works, or musical compositions legally performed before the coming into force of the present Convention, can also be performed in the future.
+(b) In the United Kingdom of Great Britain and Ireland —
+The author and publisher of any literary or artistic work first produced before the date at which this Convention comes into effect shall be entitled to all legal remedies against infringement; provided that where any person has, before the date of the publication of the Order-in-Council putting this Convention into effect, lawfully produced any work in the United Kingdom any rights or interests arising from or in connection with such production, which are subsisting and valuable at the said date, shall not be diminished or prejudiced.

@@ -1,0 +1,2 @@
+# Article XIII
+It is understood that the provisions of the present Convention cannot in any way derogate from the right belonging to the Government of each country of the Union to permit, to control, or to prohibit, by measures of domestic legislation or police, the circulation, representation, or exhibition of any works or productions in regard to which the competent authority may find it necessary to exercise that right.

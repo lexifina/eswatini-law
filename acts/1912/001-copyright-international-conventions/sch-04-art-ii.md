@@ -1,0 +1,3 @@
+# Article II
+The right of translation forming part of the copyright, the protection of the right of translation is assured under the conditions laid down by this Convention. If ten years after the expiry of the year in which a work to be protected in Her Majesty's dominions on the basis of this Convention has appeared, no translation in English has been published, the right of translating the work into English shall no longer within those dominions exclusively belong to the author.
+In the case of a book published in numbers, the aforesaid period of ten years shall commence at the end of the year in which each number is published.

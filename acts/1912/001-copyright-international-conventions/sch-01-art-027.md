@@ -1,0 +1,3 @@
+# Article 27
+The present Convention shall replace, in regard to the relations between the Contracting States, the Convention of Berne of the 9th September, 1886, including the Additional Article and the Final Protocol of the same date, as well as the Additional Act and the Interpretative Declaration of the 4th May, 1896. These instruments shall remain in force in regard to relations with States which do not ratify the present Convention.
+The Signatory States of the present Convention may declare at the exchange of ratifications that they desire to remain bound, as regards any specific point, by the provisions of the Conventions which they have previously signed.
