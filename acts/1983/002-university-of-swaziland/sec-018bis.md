@@ -1,0 +1,3 @@
+# 18bis. Validation of decisions of Senate and Council
+Notwithstanding the provisions of any other law, any decisions or resolutions made by the Council or the Senate since 11th March, 1983 but before the date of publication of this Act shall be deemed to be valid in spite of any irregularities or deficiencies in the composition of these bodies or irregularities or deficiencies in the elections or appointments of their members or any other irregularities or deficiencies whatsoever:
+Provided that the decision or resolution of the Council of 4th August, 1995 shall not be validated by this section.
