@@ -1,0 +1,3 @@
+# Signature of Convention
+In witness whereof, the undersigned plenipotentiaries, having been duly authorized, sign this Convention on behalf of the respective governments on the dates appearing opposite their signatures.
+Done at Chicago the seventh day of December, 1944, in the English language. A text drawn up in the English, French, and Spanish languages, each of which shall be of equal authenticity, shall be opened for signature at Washington, D.C. Both texts shall be deposited in the archives of the Government of the Unites States of America, and certified copies shall be transmitted by that Government to the governments of all the States which may sign or adhere to this Convention.
