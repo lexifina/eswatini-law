@@ -1,0 +1,3 @@
+# Article 11
+(1) The air consignment note is prima facie evidence of the conclusion of the contract of the receipt of the goods and of the conditions of carriage.
+(2) The statements in the air consignment note relating to the weight, dimensions and packing of the goods, as well as those relating to the number of packages, are prima facie evidence of the facts stated; those relating to the quantity, volume and conditions of the goods do not constitute evidence against the carrier except so far as they both have been, and are stated in the air consignment note to have been, checked by him in the presence of the consignor, or relate to the apparent condition of the goods.
