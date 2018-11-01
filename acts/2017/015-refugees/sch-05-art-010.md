@@ -1,0 +1,4 @@
+# Article 10 — Signature and ratification
+1. This Convention is open for signature and accession by all Member States of the Organization of African Unity and shall be ratified by signatory States in accordance with their respective constitutional processes. The instruments of ratification shall be deposited with the Administrative Secretary-General of the Organization of African Unity.
+2. The original instrument, done if possible in African languages, and in English and French, all texts being equally authentic, shall be deposited with the Administrative Secretary-General of the Organization of African Unity.
+3. Any independent African State, Member of the Organization of African Unity, may at any time notify the Administrative Secretary-General of the Organization of African Unity of its accession to this Convention.
