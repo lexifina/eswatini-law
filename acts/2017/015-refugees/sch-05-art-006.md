@@ -1,0 +1,4 @@
+# Article 6 — Travel documents
+1. Subject to Article III, Member States shall issue to refugees lawfully staying in their territories travel documents in accordance with the United Nations Convention relating to the Status of Refugees and the Schedule and Annex thereto, for the purpose of travel outside their territory, unless compelling reasons of national security or public order otherwise require. Member States may issue such a travel document to any other refugee in their territory.
+2. Where an African country of second asylum accepts a refugee from a country of first asylum, the country of first asylum may be dispensed from issuing a document with a return clause.
+3. Travel documents issued to refugees under previous international agreements by States Parties thereto shall be recognized and treated by Member States in the same way as if they had been issued to refugees pursuant to this Article.
