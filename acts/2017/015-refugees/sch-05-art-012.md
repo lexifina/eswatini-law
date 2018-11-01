@@ -1,0 +1,2 @@
+# Article 12 — Amendment
+This Convention may be amended or revised if any member State makes a written request to the Administrative Secretary-General to that effect, provided however that the proposed amendment shall not be submitted to the Assembly of Heads of State and Government for consideration until all Member States have been duly notified of it and a period of one year has elapsed. Such an amendment shall not be effective unless approved by at least two thirds of the Member States Parties to the present Convention.
