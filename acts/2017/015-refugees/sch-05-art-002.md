@@ -1,0 +1,7 @@
+# Article 2 — Asylum
+1. Member States of the OAU shall use their best endeavours consistent with their respective legislations to receive refugees and to secure the settlement of those refugees who, for well-founded reasons, are unable or unwilling to return to their country of origin or nationality.
+2. The grant of asylum to refugees is a peaceful and humanitarian act and shall not be regarded as an unfriendly act by any Member State.
+3. No person shall be subjected by a Member State to measures such as rejection at the frontier, return or expulsion, which would compel him to return to or remain in a territory where his life, physical integrity or liberty would be threatened for the reasons set out in Article 1, paragraphs 1 and 2.
+4. Where a Member State finds difficulty in continuing to grant asylum to refugees, such Member State may appeal directly to other Member States and through the OAU, and such other Member States shall in the spirit of African solidarity and international cooperation take appropriate measures to lighten the burden of the Member State granting asylum.
+5. Where a refugee has not received the right to reside in any country of asylum, he may be granted temporary residence in any country of asylum in which he first presented himself as a refugee pending arrangement for his resettlement in accordance with the preceding paragraph.
+6. For reasons of security, countries of asylum shall, as far as possible, settle refugees at a reasonable distance from the frontier of their country of origin.
