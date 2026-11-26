@@ -2,6 +2,13 @@
 
 This file is written by the build on 2026-10-30, the day the source data was retrieved.
 
+## Since November 2026
+
+Further versions are built by the build in Lexifina's build scripts: `sz_parse.py` reads each PDF's own text layer
+(no OCR; scans are skipped) and splits it into sections; `sz_build.py` dates each text by the rules in
+[`STRUCTURE.md`](STRUCTURE.md) and appends one commit per version with `git fast-import`, fast-forward only.
+Corrections are appended as `Kind: correction` commits; history is never rewritten.
+
 ## Sources
 
 | Source | Address | Retrieved | Licence |
