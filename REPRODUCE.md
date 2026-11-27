@@ -4,10 +4,7 @@ This file is written by the build on 2026-10-30, the day the source data was ret
 
 ## Since November 2026
 
-Further versions are built by the build in Lexifina's build scripts: `sz_parse.py` reads each PDF's own text layer
-(no OCR; scans are skipped) and splits it into sections; `sz_build.py` dates each text by the rules in
-[`STRUCTURE.md`](STRUCTURE.md) and appends one commit per version with `git fast-import`, fast-forward only.
-Corrections are appended as `Kind: correction` commits; history is never rewritten.
+Further versions are built by the build in Lexifina's build scripts: `sz_gzfetch.py` downloads Government Gazette issues from the Internet Archive's copies of Gazettes.Africa (closed; listed with the Wayback CDX API for `archive.gazettes.africa/archive/sz/` and `gazettes.africa/archive/sz/`, read in raw `id_` form); `sz_gz.py` splits each Gazette, and each gov.sz Gazette, into its Acts ("(Act No. N of YYYY)" with "I ASSENT") and legal notices ("LEGAL NOTICE NO. N OF YYYY"), skipping Bills, general notices and individual measures (appointments, acting appointments, changes of name); `sz_parse.py` reads each PDF's own text layer (no OCR; scans are skipped) and splits it into sections; `sz_build.py` dates each text by the rules in [`STRUCTURE.md`](STRUCTURE.md) and appends one commit per version with `git fast-import`, fast-forward only. Corrections are appended as `Kind: correction` commits; history is never rewritten.
 
 ## Sources
 
