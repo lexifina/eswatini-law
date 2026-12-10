@@ -97,13 +97,13 @@ A second build from the same corpus into an empty folder gave identical hashes f
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote the adapter and configuration and chose the acts. No model wrote, summarised or transformed legal text: the text is parsed by deterministic code.
+- An AI model wrote the adapter and configuration and chose the acts. No model wrote, summarised or transformed legal text: the text is parsed by deterministic code.
 - Prevention of Corruption Act: none at data-build time; units are parsed by code from the published page.
 - Serious Offences (Confiscation of Proceeds) Act: none at data-build time; units are parsed by code from the published page.
